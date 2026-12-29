@@ -19,7 +19,7 @@ fn pearson(edges: &[[u32; 3]], i: usize, j: usize) -> Option<f64> {
             .sum::<f64>()
     };
     let d = (var(i, mx) * var(j, my)).sqrt();
-    (d > 0.0).then(|| cov / d)
+    (d > 0.0).then_some(cov / d)
 }
 
 proptest! {

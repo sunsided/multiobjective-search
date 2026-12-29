@@ -66,7 +66,7 @@ proptest! {
         prop_assert_eq!(costs, pareto_costs(&problem(&grid3, s, t)));
     }
 
-    /// NetMaker: strongly connected, out-degrees and cost bands as defined,
+    /// `NetMaker`: strongly connected, out-degrees and cost bands as defined,
     /// deterministic; queries in the first and last tenth.
     #[test]
     fn netmaker_instances(n in 10..60_u32, locality in 2..12_u32, seed: u64) {
