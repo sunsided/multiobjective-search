@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.3](https://github.com/sunsided/multiobjective-search/compare/v0.1.2...v0.1.3) - 2026-12-29
+
+### Changed
+
+- Update the rust-toolchain action pin
+- Point the homepage to planningandsearch.rs
+
+### Fixed
+
+- Fix the clippy lints of Rust 1.101
+
 ## [0.1.2](https://github.com/sunsided/multiobjective-search/compare/v0.1.1...v0.1.2) - 2026-11-27
 
 ### Changed
